@@ -64,7 +64,7 @@ const projects = [
       "Event Search & Filtering",
       "Registration Conflict Detection",
     ],
-    demo: "/videos/smart-event-demo.mp4",
+    demo: `${import.meta.env.BASE_URL}videos/smart-event-demo.mp4`,
     repo: socialLinks.github,
     featured: true,
   },
@@ -74,7 +74,7 @@ const projects = [
     description:
       "An AI-powered resume matching and candidate evaluation platform designed to streamline recruitment and support more informed candidate selection.",
     technologies: ["Artificial Intelligence", "Resume Matching", "Candidate Evaluation"],
-    demo: "/videos/talentsync-ai-demo.mp4",
+    demo: `${import.meta.env.BASE_URL}videos/talentsync-ai-demo.mp4`,
     repo: socialLinks.github,
   },
 
@@ -210,7 +210,7 @@ function Hero() {
         
           </p>
           <div className="hero-actions">
-            <a className="button primary" href="/Valluru_Venkata_Akshitha_Resume.pdf" download>
+            <a className="button primary" href={`${import.meta.env.BASE_URL}Valluru_Venkata_Akshitha_Resume.pdf`} download>
               <Download size={18} /> Download Resume
             </a>
             <a className="button secondary" href="#projects">
@@ -237,7 +237,7 @@ function Hero() {
           <div className="orbit orbit-one" />
           <div className="orbit orbit-two" />
           <div className="portrait-ring">
-            <img src="/akshitha.jpeg" alt="Professional portrait of Akshitha" />
+            <img src={`${import.meta.env.BASE_URL}akshitha.jpeg`} alt="Professional portrait of Akshitha" />
           </div>
           <motion.div
             className="floating-card code-card"
@@ -520,7 +520,7 @@ function Contact() {
             <a href={socialLinks.linkedin} target="_blank" rel="noreferrer">
               <Linkedin /><span><small>Connect professionally</small>LinkedIn</span><ArrowRight />
             </a>
-            <a href="/Valluru_Venkata_Akshitha_Resume.pdf" download>
+            <a href={`${import.meta.env.BASE_URL}Valluru_Venkata_Akshitha_Resume.pdf`} download>
               <Download /><span><small>View my experience</small>Download Resume</span><ArrowRight />
             </a>
           </div>
