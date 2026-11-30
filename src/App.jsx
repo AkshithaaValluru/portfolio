@@ -64,7 +64,7 @@ const projects = [
       "Event Search & Filtering",
       "Registration Conflict Detection",
     ],
-    demo: `${import.meta.env.BASE_URL}videos/smart-event-demo.mp4`,
+    demo: "https://youtu.be/jFU4Fzwaoz0",
     repo: socialLinks.github,
     featured: true,
   },
