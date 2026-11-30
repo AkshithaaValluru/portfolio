@@ -74,7 +74,7 @@ const projects = [
     description:
       "An AI-powered resume matching and candidate evaluation platform designed to streamline recruitment and support more informed candidate selection.",
     technologies: ["Artificial Intelligence", "Resume Matching", "Candidate Evaluation"],
-    demo: `${import.meta.env.BASE_URL}videos/talentsync-ai-demo.mp4`,
+    demo: "https://youtu.be/007Pz_zhWlY",
     repo: socialLinks.github,
   },
 
